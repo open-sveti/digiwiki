@@ -5,7 +5,6 @@ eleventyNavigation: { key: Home, order: 1 }
 
 # [➀ne](//buildawesome.one/) Starter
 
-
 <big>One of the smallest and easiest to maintain starters for Build Awesome (11ty)
 — perfect for blogs, docs, landing pages, or anything content-driven.</big>
 
@@ -33,6 +32,7 @@ https://github.com/11ty/eleventy-base-blog
 
 ```treeview
 ├── .build/
+├── .github/
 ├── blog/
 ├── media/
 ├── LICENSE.md
@@ -64,12 +64,6 @@ https://github.com/11ty/eleventy-base-blog
 ```
 
 </td></tr></table>
-<style>
-  .borderless {
-    th { padding-bottom: 0; vertical-align: middle }
-    pre { padding: 0; margin: 0 }
-  }
-</style>
 
 ---
 
