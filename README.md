@@ -19,7 +19,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
 
-At its core, ➀ne Starter is powered by the [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.
+<big>➀ne Starter is built on/for the [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.</big>
 
 </article>
 <div class="grid">
