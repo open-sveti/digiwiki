@@ -19,24 +19,24 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
 
-In its core, ➀ne Starter is powered by [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.
+At its core, ➀ne Starter is powered by the [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.
 
 </article>
 <div class="grid">
 <article>
 
-JS helpers are distributed via separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), and thus can be used without ➀ne Starter at all.
+JS helpers are distributed via the separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), so you can use them independently too.
 
 </article><article>
 
-Base templates and CSS styles are provided by the separate, minimalistic [Blades&nbsp;CSS](//blades.dev/) framework.
+Base templates and CSS styles are provided by the separate, minimalist [Blades&nbsp;CSS](//blades.dev/) framework.
 
 </article>
 </div>
 <footer>
 <p style="writing-mode: vertical-rl; font-size: 500%; font-weight: 50">{</p>
 
-Finally, there is [➀ne&nbsp;Config](//buildawesome.one/config/) package, integrating all the above with [dozen](//github.com/open-sveti/one/blob/main/config/package.json) of other essential packages, so that ➀ne Starter has no custom JS at all!
+Finally, there is the [➀ne&nbsp;Config](//buildawesome.one/config/) package, integrating all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages, so that ➀ne Starter itself has no custom JS at all 🌱
 
 </footer>
 </article>
