@@ -16,7 +16,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 
 ## Extremely slim <sub style>microservice architecture</sub>
 
-<article class="breakout-item-max" style="font-size: larger">
+<article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
 
 In its core, ➀ne Starter is powered by [Build&nbsp;Awesome&nbsp;(11ty)](//build.awesome.me/) static site generator.
@@ -25,15 +25,20 @@ In its core, ➀ne Starter is powered by [Build&nbsp;Awesome&nbsp;(11ty)](//buil
 <div class="grid">
 <article>
 
-All JS helpers are distributed via separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), and thus can be used without ➀ne Starter at all.
+JS helpers are distributed via separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), and thus can be used without ➀ne Starter at all.
 
-</article>
-<article>
+</article><article>
 
 Base templates and CSS styles are provided by the separate, minimalistic [Blades&nbsp;CSS](//blades.dev/) framework.
 
 </article>
 </div>
+<footer>
+<p style="writing-mode: vertical-rl; font-size: 500%; font-weight: 50">{</p>
+
+Finally, there is [➀ne&nbsp;Config](//buildawesome.one/config/) package, integrating all the above with [dozen](//github.com/open-sveti/one/blob/main/config/package.json) of other essential packages, so that ➀ne Starter has no custom JS at all!
+
+</footer>
 </article>
 
 ---
