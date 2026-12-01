@@ -29,7 +29,7 @@
     "footer": "Powered by <span class='dark-auto'><object data='https://buildawesome.one/gh.svg'></object> × <object data='https://blades.dev/gh.svg'></object></span>",
     "generator": "Build Awesome ➀ne Starter (https://starter.buildawesome.one/)",
     "language": "en",
-    "logo": "<i class='fa-brands fa-square-build-awesome-stroke fa-lg'></i> <b>Logo</b>",
+    "logo": "<b>➀ Logo</b>",
     "subtitle": "",
     "styles": [
       "https://cdn.jsdelivr.net/npm/@sveti/blades@3/css/blades.ninja.css?min=0",
