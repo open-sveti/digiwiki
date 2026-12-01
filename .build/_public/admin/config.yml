@@ -1,22 +1,29 @@
 # yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
 
+# Per https://sveltiacms.app/en/docs/start#manual-installation
+
 backend:
   name: github
-  repo: YOUR_USER/REPO # @TODO: replace with your own repo!
+  repo: YOUR_USER/REPO #TODO: replace with your own!
   branch: main
 
-# Global configuration
 media_folder: /media
 public_folder: /media
 output:
   omit_empty_optional_fields: true
 
-# Simple folder collection similar to https://sveltiacms.app/en/docs/start#manual-installation
 collections:
-  - name: content
-    label: Content
-    folder: /blog/
-    slug: "{{fields._slug}}"
+  - label: Page(s)
+    name: pages
+    folder: /
+    slug: "{{permalink}}"
+    fields:
+      - { label: Permalink, name: permalink, widget: string, required: false, hint: Leave empty to unpublish }
+      - &body { label: Body, name: body, widget: richtext }
+  - label: Post(s)
+    name: posts
+    folder: /blog
     fields:
       - { label: Title, name: title, widget: string, required: false }
-      - { label: Body, name: body, widget: markdown, required: false }
+      - { label: Date, name: date, widget: datetime, type: date }
+      - *body
