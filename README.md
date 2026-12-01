@@ -168,3 +168,7 @@ npm run stage  # serve production version locally
   4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
 
 <!--{.unlist .grid}-->
+
+---
+
+A [Sveti Foundation](//sveti.foundation/) project ✨
