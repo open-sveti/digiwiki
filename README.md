@@ -45,11 +45,11 @@ All of this is maintained by the Community. The only things to take care of by y
 
 1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata,
 2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and styles,
-3. your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
+3. and your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
 
 That's it! No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
 
-Such "slim" architecture makes **➀ Starter** one of the smallest and easiest to maintain starters for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
+Such a "slim" architecture makes **➀ Starter** one of the smallest and easiest to maintain starters for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
 ---
 
