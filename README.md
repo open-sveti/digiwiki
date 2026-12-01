@@ -14,7 +14,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 
 ---
 
-## Extremely slim <br><sub style>microservice architecture</sub>
+## Slim client <br><sub style>architecture</sub>
 
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
@@ -25,7 +25,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <div class="grid">
 <article>
 
-<i class="fa-solid fa-puzzle-piece"></i> JS helpers are distributed via the separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), so they are not part of the Starter.
+<i class="fa-solid fa-puzzle-piece"></i> JS helpers are distributed via the separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), so they are independent from the Starter.
 
 </article><article>
 
@@ -36,10 +36,31 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <footer style="display: flex; gap: 1rem">
 <big style="font-size: 2em">📦</big>
 
-Finally, there is a single ready-to-go [➀ne&nbsp;Config](//buildawesome.one/config/) package, integrating all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
+Finally, there is a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package, preconfiguring all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
 
 </footer>
 </article>
+
+All of this is maintained by the Community. The only things to take care of by yourself are:
+
+1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata,
+2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and styles,
+3. your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
+
+That's it! No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
+
+Such "slim" architecture makes **➀ Starter** one of the smallest and easiest to maintain starters for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
+
+---
+
+## Getting updates <br><sub style>has never been easier</sub>
+
+```sh
+cd .build/
+npm up --save
+```
+
+➀ne Config package automatically tracks ➀ne Plugin, ➀ne CLI, Blades CSS, and a dozen other packages.
 
 ---
 
