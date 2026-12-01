@@ -44,8 +44,8 @@ Finally, there is a single reusable [➀ne&nbsp;Config](//buildawesome.one/confi
 All of this is maintained by the Community. The only things to take care of by yourself are:
 
 1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata,
-2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and styles,
-3. and your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
+2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css),
+3. and [of course] your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
 
 <mark>That's it!</mark> No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
 

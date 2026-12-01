@@ -8,19 +8,6 @@
   <meta name="generator" content="{{ site.generator }}">
   <meta property="og:title" content="{{ title | d(site.title) | striptags }}">
   <meta name="twitter:card" content="summary_large_image">
-  <style>
-    object { vertical-align: text-top } /*TODO: move to blades.css */
-    body > footer { text-align: center; padding-bottom: 3rem; font-size: medium }
-    article {
-      border: 1px solid var(--pico-secondary-border);
-      h3 { margin-top: 0 }
-      p:last-child { margin-bottom: 0 }
-    }
-    .borderless {
-      th { padding-bottom: 0; vertical-align: middle }
-      pre { padding: 0; margin: 0 }
-    }
-  </style>
   {{ content_for_header | safe }}
 {% endset %}
 
@@ -35,5 +22,5 @@
     {{ content | safe }}
   </main>
   <hr>
-  <footer>{{ site.footer | safe }} © {{ site.year }}</footer>
+  <footer class="container">{{ site.footer | safe }} © {{ site.year }}</footer>
 {% endblock %}

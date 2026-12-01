@@ -1,0 +1,29 @@
+/* Custom styles go below */
+body > hr {
+  margin-bottom: 0;
+}
+body > footer {
+  text-align: center;
+  font-size: medium;
+}
+article {
+  border: 1px solid var(--pico-secondary-border);
+}
+
+/*TODO: consider moving to blades/ninja.css */
+object {
+  vertical-align: text-top;
+}
+article p:last-child {
+  margin-bottom: 0;
+}
+.borderless {
+  th {
+    padding-bottom: 0;
+    vertical-align: middle;
+  }
+  pre {
+    padding: 0;
+    margin: 0;
+  }
+}
