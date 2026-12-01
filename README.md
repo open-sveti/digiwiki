@@ -67,13 +67,22 @@ https://github.com/11ty/eleventy-base-blog
 
 ---
 
-## [Blog](/blog/) included!
+## Features included
+
+<big>
+
+- [Blog](/blog/)
+- [CMS](/admin/)
+- [Feed](/feed.xml)
+- [Sitemap](/sitemap.xml)
+
+<!--{.columns}-->
+
+</big>
 
 ---
 
 ## Local development
-
-As simple as:
 
 ```sh
 cd .build/
