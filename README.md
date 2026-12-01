@@ -64,9 +64,9 @@ npm up --save
 
 ---
 
-## Feel the difference
+## Content-first <br><sub style>by design</sub>
 
-By [literally] hiding inside `.build` subfolder, it declutters the project root for your content:
+By [literally] hiding inside the `.build` subfolder, it declutters the project root for your content. Feel the difference:
 
 <table class="borderless">
 <tr><th>
@@ -114,12 +114,6 @@ https://github.com/11ty/eleventy-base-blog
 ```
 
 </td></tr></table>
-
----
-
-## Under the hood <br><sub style>`.build` subfolder</sub>
-
-https://github.com/open-sveti/one-starter/tree/main/.build
 
 ---
 
