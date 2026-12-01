@@ -16,10 +16,17 @@ collections:
   - label: Page(s)
     name: pages
     folder: /
-    slug: "{{permalink}}"
     fields:
-      - { label: Permalink, name: permalink, widget: string, required: false, hint: Leave empty to unpublish }
       - &body { label: Body, name: body, widget: richtext }
+      - label: Custom permalink (default = Slug)
+        name: permalink
+        widget: string
+        required: false
+        hint: |-
+          Trailing slash required!  
+          ✅ `/`  
+          ✅ `about/`  
+          ❌ `about`
   - label: Post(s)
     name: posts
     folder: /blog
