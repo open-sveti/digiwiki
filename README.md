@@ -49,7 +49,7 @@ All of this is maintained by the Community. The only things to take care of by y
 
 That's it! No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
 
-Such a "slim" architecture makes **➀ Starter** one of the smallest and easiest to maintain starters for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
+Such a "slim client" architecture makes **➀ Starter** one of the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
 ---
 
@@ -141,3 +141,26 @@ npm start      # development
 npm run stage  # serve production version locally
                # ready to deploy! 🚀
 ```
+
+---
+
+## <sup style>Deploy options</sup>
+
+- ### GitHub Pages
+  1. Go to [one-starter](https://github.com/open-sveti/one-starter) repo  
+     and click **Use this template > New**.
+  2. Give it a name, and **Create**.
+  3. Go to **Settings > Pages**,  
+     and set **Source: GitHub Actions**.
+  4. Go to **Actions** and find  
+     **Deploy to GitHub Pages** workflow.
+  5. Run it for the `main` branch.
+  6. _Done!_ <!--{style="--list-marker:'✔ '"}-->
+
+- ### Netlify
+  1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
+  2. **Connect to GitHub** or GitLab.
+  3. **Save & Deploy**.
+  4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
+
+<!--{.unlist .grid}-->
