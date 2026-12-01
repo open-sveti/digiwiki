@@ -100,10 +100,10 @@ https://github.com/11ty/eleventy-base-blog
 
 <big>
 
-- [Blog](/blog/)
-- [CMS](/admin/)
-- [Feed](/feed.xml)
-- [Sitemap](/sitemap.xml)
+- [Blog](//starter.buildawesome.one/blog/)
+- [CMS](//starter.buildawesome.one/admin/)
+- [Feed](//starter.buildawesome.one/feed.xml)
+- [Sitemap](//starter.buildawesome.one/sitemap.xml)
 
 <!--{.columns}-->
 
