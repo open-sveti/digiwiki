@@ -14,7 +14,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 
 ---
 
-## Slim client <br><sub style>architecture</sub>
+## Thin client <br><sub style>architecture</sub>
 
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
@@ -47,9 +47,9 @@ All of this is maintained by the Community. The only things to take care of by y
 2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and styles,
 3. and your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
 
-That's it! No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
+<mark>That's it!</mark> No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
 
-Such a "slim client" architecture makes **➀ Starter** one of the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
+Such a "thin client" architecture makes **➀ Starter** one of the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
 ---
 
