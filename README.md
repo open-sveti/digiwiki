@@ -14,7 +14,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 
 ---
 
-## Extremely slim <sub style>microservice architecture</sub>
+## Extremely slim <br><sub style>microservice architecture</sub>
 
 <article class="breakout-item-max" style="font-size: larger; border-top: none; background: none">
 <article>
@@ -96,7 +96,7 @@ https://github.com/11ty/eleventy-base-blog
 
 ---
 
-## Features included <sub style>out of the box</sub>
+## Features included <br><sub style>out of the box</sub>
 
 <big>
 
@@ -111,7 +111,7 @@ https://github.com/11ty/eleventy-base-blog
 
 ---
 
-## Local development <sub style>as simple as</sub>
+## Local development <br><sub style>as simple as</sub>
 
 ```sh
 cd .build/
