@@ -146,28 +146,34 @@ npm run stage  # serve production version locally
 
 ## <sup style>Deploy options</sup>
 
-- ### GitHub Pages
+<section class="grid"><div>
 
-  [![](https://github.com/open-sveti/one-starter/actions/workflows/pages.yml/badge.svg)](https://open-sveti.github.io/one-starter/)
-  1. Go to [one-starter](https://github.com/open-sveti/one-starter) repo  
-     and click **Use this template > New**.
-  2. Give it a name and **Create**.
-  3. Go to **Settings > Pages**  
-     and set **Source: GitHub Actions**.
-  4. Go to **Actions** and find  
-     **Deploy to GitHub Pages** workflow.
-  5. Run it for the `main` branch.
-  6. _Done!_ <!--{style="--list-marker:'✔ '"}-->
+### GitHub Pages
 
-- ### Netlify
+[![](https://github.com/open-sveti/one-starter/actions/workflows/pages.yml/badge.svg)](https://open-sveti.github.io/one-starter/)
 
-  [![](https://api.netlify.com/api/v1/badges/346efcff-c92c-4f1c-bf3c-047049fc6a8c/deploy-status)](https://one-starter.netlify.app/)
-  1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
-  2. **Connect to GitHub** or GitLab.
-  3. **Save & Deploy**.
-  4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
+1. Go to [one-starter](https://github.com/open-sveti/one-starter) repo  
+   and click **Use this template > New**.
+2. Give it a name and **Create**.
+3. Go to **Settings > Pages**  
+   and set **Source: GitHub Actions**.
+4. Go to **Actions** and find  
+   **Deploy to GitHub Pages** workflow.
+5. Run it for the `main` branch.
+6. _Done!_ <!--{style="--list-marker:'✔ '"}-->
 
-<!--{.unlist .grid}-->
+</div><div>
+
+### Netlify
+
+[![](https://api.netlify.com/api/v1/badges/346efcff-c92c-4f1c-bf3c-047049fc6a8c/deploy-status)](https://one-starter.netlify.app/)
+
+1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
+2. **Connect to GitHub** or GitLab.
+3. **Save & Deploy**.
+4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
+
+</div></section>
 
 ---
 
