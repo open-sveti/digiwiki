@@ -66,7 +66,7 @@ npm up --save
 
 ## Content-first <br><sub style>by design</sub>
 
-By [literally] hiding inside the `.build` subfolder, it declutters the project root for your content. Feel the difference:
+By [literally] hiding inside the `.build/` subfolder, it declutters the project root for your content. Feel the difference:
 
 <table class="borderless">
 <tr><th>
