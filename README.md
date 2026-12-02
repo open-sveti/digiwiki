@@ -162,7 +162,7 @@ npm run stage  # serve production version locally
 - ### Netlify
 
   [![](https://api.netlify.com/api/v1/badges/346efcff-c92c-4f1c-bf3c-047049fc6a8c/deploy-status)](https://one-starter.netlify.app/)
-  1. Click [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
+  1. [![](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/open-sveti/one-starter&base=.build/)
   2. **Connect to GitHub** or GitLab.
   3. **Save & Deploy**.
   4. _Done!_ <!--{style="--list-marker:'✔ '"}-->
@@ -173,7 +173,7 @@ npm run stage  # serve production version locally
 
 ## [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>from Sveltia CMS Launch Party</sub>
 
-<iframe class="breakout-item-max" height="400" src="https://www.youtube-nocookie.com/embed/e3FcrEE7stc?si=io4GQe8g3Voo7QMZ&amp;start=1786" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe class="breakout-item-max opt" height="400" src="https://www.youtube-nocookie.com/embed/e3FcrEE7stc?si=io4GQe8g3Voo7QMZ&amp;start=1786" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---
 
