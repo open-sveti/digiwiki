@@ -49,7 +49,7 @@ Our Community maintains it all -- you only need to take care of:
 
 <mark>That's it:</mark> no JS config, no JS helpers, no CLI scripts, no base templates, no base styles to maintain!
 
-Such a "thin client" architecture makes **➀ Starter** one of the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
+Such a "thin client" architecture makes **➀ne Starter** arguably the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
 ---
 
