@@ -43,11 +43,11 @@ Finally, a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) packa
 
 Our Community maintains it all -- you only need to take care of:
 
-1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata,
-2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css),
-3. and [of course] your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
+1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata;
+2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css);
+3. and your [content](//github.com/search?q=repo%3Aopen-sveti%2Fone-starter++language%3Amd&type=code).
 
-<mark>That's it!</mark> No JS config, no JS helpers, no CLI scripts, no base templates and no base styles to maintain.
+<mark>That's it:</mark> no JS config, no JS helpers, no CLI scripts, no base templates, no base styles to maintain!
 
 Such a "thin client" architecture makes **➀ Starter** one of the smallest and easiest to maintain templates for Build Awesome (11ty) [ever created](//buildawesome.one/starters/).
 
