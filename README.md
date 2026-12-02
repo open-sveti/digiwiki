@@ -6,7 +6,7 @@ eleventyNavigation: { key: Home, order: 1 }
 <h1>➀ Starter</h1>
 
 <big>One of the [smallest](//buildawesome.one/starters/) and easiest to maintain starters for Build Awesome (11ty)
-— perfect for blogs, docs, landing pages, or anything content-driven.</big>
+-- perfect for blogs, docs, landing pages, or anything content-driven.</big>
 
 Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.dev/).
 
@@ -36,12 +36,12 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <footer style="display: flex; gap: 1rem">
 <big style="font-size: 2em">📦</big>
 
-Finally, there is a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package, wrapping all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
+Finally, a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package bundles everything above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
 
 </footer>
 </article>
 
-All of this is maintained by the Community. The only things to take care of by yourself are:
+Our Community maintains it all -- you only need to take care of:
 
 1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata,
 2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css),
