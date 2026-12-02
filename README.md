@@ -36,7 +36,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <footer style="display: flex; gap: 1rem">
 <big style="font-size: 2em">📦</big>
 
-Finally, there is a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package, preconfiguring all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
+Finally, there is a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) package, wrapping all of the above with a [dozen](//github.com/open-sveti/one/blob/main/config/package.json) other essential packages.
 
 </footer>
 </article>
