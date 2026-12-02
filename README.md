@@ -53,7 +53,7 @@ Such a "thin client" architecture makes **➀ Starter** one of the smallest and 
 
 ---
 
-## Getting updates <br><sub style>has never been easier</sub>
+## ~~Merging~~ Getting updates <br><sub style>has never been easier</sub>
 
 ```sh
 cd .build/
