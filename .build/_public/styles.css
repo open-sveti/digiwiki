@@ -9,6 +9,9 @@ body > footer {
 article {
   border: 1px solid var(--pico-secondary-border);
 }
+iframe {
+  border-radius: var(--pico-border-radius);
+}
 
 /*TODO: consider moving to blades/ninja.css */
 object {

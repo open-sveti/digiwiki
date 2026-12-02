@@ -171,4 +171,10 @@ npm run stage  # serve production version locally
 
 ---
 
+## [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>at Sveltia CMS Launch Party</sub>
+
+<iframe class="breakout-item-max" height="400" src="https://www.youtube-nocookie.com/embed/e3FcrEE7stc?si=io4GQe8g3Voo7QMZ&amp;start=1786" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+---
+
 A [Sveti Foundation](//sveti.foundation/) project ✨
