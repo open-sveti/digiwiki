@@ -41,7 +41,7 @@ Finally, a single reusable [➀ne&nbsp;Config](//buildawesome.one/config/) packa
 </footer>
 </article>
 
-Our Community maintains it all -- you only need to take care of:
+The Community maintains it all -- you only need to take care of:
 
 1. [package.json](//github.com/open-sveti/one-starter/blob/main/.build/package.json) with your site metadata;
 2. [default.njk](//github.com/open-sveti/one-starter/blob/main/.build/_includes/default.njk) layout and [styles.css](//github.com/open-sveti/one-starter/blob/main/.build/_public/styles.css);
