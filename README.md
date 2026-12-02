@@ -25,7 +25,7 @@ Powered by [Build Awesome ➀ne](//buildawesome.one/) and [Blades CSS](//blades.
 <div class="grid">
 <article>
 
-<i class="fa-solid fa-puzzle-piece"></i> JS helpers are distributed via the separate, unopinionated [➀ne Plugin](//buildawesome.one/plugin/), so they are independent from the Starter.
+<i class="fa-solid fa-puzzle-piece"></i> JS helpers are distributed via the separate, unopinionated [➀ne&nbsp;Plugin](//buildawesome.one/plugin/), so they are independent from the Starter.
 
 </article><article>
 
