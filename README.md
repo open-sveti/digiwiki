@@ -179,4 +179,4 @@ npm run stage  # serve production version locally
 
 https://github.com/open-sveti/one-starter
 
-A [Sveti Foundation](//sveti.foundation/) project ✨
+// A [Sveti Foundation](//sveti.foundation/) project ✨
