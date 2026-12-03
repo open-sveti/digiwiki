@@ -26,7 +26,7 @@
     },
     "base": "https://starter.buildawesome.one/",
     "favicon": "https://blades.dev/favicon.ico",
-    "footer": "<object data='https://buildawesome.one/gh-content.svg' class='dark-auto'></object> is powered by <span class='dark-auto'><object data='https://buildawesome.one/gh.svg'></object> × <object data='https://blades.dev/gh.svg'></object></span>",
+    "footer": "Powered by <span class='dark-auto'><object data='https://buildawesome.one/gh.svg'></object> × <object data='https://blades.dev/gh.svg'></object></span>",
     "generator": "Build Awesome ➀ne Starter (https://starter.buildawesome.one/)",
     "language": "en",
     "logo": "<b>➀ Logo</b>",
