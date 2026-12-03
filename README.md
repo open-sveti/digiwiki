@@ -179,8 +179,5 @@ npm run stage  # serve production version locally
 
 ## [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>from Sveltia CMS Launch Party</sub>
 
-<sub hidden><hr>
-
-// A [Sveti Foundation](//sveti.foundation/) project ✨
-
-</sub>
+<hr hidden>
+<sub hidden>// A [Sveti Foundation](//sveti.foundation/) project ✨</sub>
