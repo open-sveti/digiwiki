@@ -1,4 +1,4 @@
 - permalink: false
   eleventyNavigation:
-    key: <i class="fa-brands fa-github"></i>
+    key: <i class="fa-brands fa-github fa-lg"></i>
     url: https://github.com/open-sveti/one-starter
