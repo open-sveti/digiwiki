@@ -177,16 +177,10 @@ npm run stage  # serve production version locally
 
 ---
 
-<section class="grid"><div>
-
 ## [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>from Sveltia CMS Launch Party</sub>
 
-</div><div>
+<sub hidden><hr>
 
-## [<i class="fa-brands fa-github"></i> one-starter](https://github.com/open-sveti/one-starter) repo
+// A [Sveti Foundation](//sveti.foundation/) project ✨
 
-</div></section>
-
-<hr class hidden>
-
-<sub class="faded">// A [Sveti Foundation](//sveti.foundation/) project ✨</sub>
+</sub>
