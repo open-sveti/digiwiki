@@ -177,12 +177,16 @@ npm run stage  # serve production version locally
 
 ---
 
-## [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>from Sveltia CMS Launch Party</sub>
+<section class="grid"><div>
 
-<iframe class="breakout-item-max opt" height="400" src="https://www.youtube-nocookie.com/embed/e3FcrEE7stc?si=io4GQe8g3Voo7QMZ&amp;start=1786" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+### [Live demo](https://www.youtube.com/watch?v=e3FcrEE7stc&t=1786s) <br><sub style>from Sveltia CMS Launch Party</sub>
 
----
+</div><div>
 
-https://github.com/open-sveti/one-starter
+### [<i class="fa-brands fa-github"></i> GitHub repo](https://github.com/open-sveti/one-starter) <br><sub style>@open-sveti/one-starter</sub>
 
-// A [Sveti Foundation](//sveti.foundation/) project ✨
+</div></section>
+
+<hr class hidden>
+
+<sub class="faded">// A [Sveti Foundation](//sveti.foundation/) project ✨</sub>

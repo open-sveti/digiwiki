@@ -4,7 +4,7 @@ body > hr {
 }
 body > footer {
   text-align: center;
-  font-size: medium;
+  font-size: small;
 }
 article {
   border: 1px solid var(--pico-secondary-border);
@@ -15,7 +15,7 @@ iframe {
 
 /*TODO: consider moving to blades/ninja.css */
 object {
-  vertical-align: text-top;
+  vertical-align: bottom;
 }
 article p:last-child {
   margin-bottom: 0;
