@@ -13,7 +13,7 @@
 
 {% block body %}
   <nav class="container">
-    <ul><li><a href="/">{{ site.logo | safe }}</a></li></ul>
+    <ul><li><a href="/" class="logo contrast">{{ site.logo | safe }}</a></li></ul>
     {{ collections.all | eleventyNavigation | eleventyNavigationToHtml | safe }}
   </nav>
   <main class="container breakout-all">

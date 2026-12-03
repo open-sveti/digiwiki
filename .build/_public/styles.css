@@ -12,6 +12,9 @@ article {
 iframe {
   border-radius: var(--pico-border-radius);
 }
+.logo {
+  align-items: center;
+}
 
 /*TODO: consider moving to blades/ninja.css */
 object {
