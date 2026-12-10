@@ -1,9 +1,10 @@
 ---
-dg-publish: true
+title: Git
 includes:
   - text: "{#commit-email-privacy}"
   - path: https://raw.githubusercontent.com/anyblades/git-commit-email-privacy/refs/heads/main/README.md
 ---
+
 ### `git rebase -i`
 
 <kbd>i</kbd>
@@ -14,6 +15,7 @@ includes:
 : paste
 <kbd>Esc, wq, Enter</kbd>
 : save & apply
+
 ### Remove Git Submodule Completely
 
 ```sh
@@ -118,7 +120,9 @@ git rest --hard
 ```
 
 ---
+
 ### Clone with a separate `.git` directory
+
 ```sh
 git clone https://github.com/user/repo.git --separate-git-dir ~/Developer/repo.git
 ```
