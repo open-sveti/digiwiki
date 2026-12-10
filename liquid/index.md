@@ -1,5 +1,5 @@
 ---
-title: Liquid template language
+title: Liquid (templating language)
 ---
 
 ##### Create array

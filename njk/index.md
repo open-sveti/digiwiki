@@ -1,5 +1,5 @@
 ---
-title: Nunjucks template language
+title: Nunjucks (templating language)
 ---
 
 ##### Sort array by attribute
