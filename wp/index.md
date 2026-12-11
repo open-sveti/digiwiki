@@ -1,3 +1,6 @@
+---
+title: WordPress
+---
 The dispute between Automattic CEO Matt Mullenweg and managed host WP Engine fractured trust in WordPress’s open-source governance, slowing core development and pushing enterprises toward alternative stacks.
 Timeline of Key Events
  * Sept 2024 – Trigger: Mullenweg calls WP Engine a "cancer to WordPress" for alleged trademark infringement and low open-source contributions, then blocks WP Engine servers from accessing WordPress.org plugin/theme updates.
