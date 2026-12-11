@@ -126,3 +126,8 @@ git rest --hard
 ```sh
 git clone https://github.com/user/repo.git --separate-git-dir ~/Developer/repo.git
 ```
+
+### Create and switch to a new branch
+```sh
+git switch -c BRANCH_NAME
+```
