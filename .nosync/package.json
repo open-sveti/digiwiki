@@ -13,7 +13,8 @@
   },
   "dependencies": {
     "@awesome.me/buildawesome": "^4.0.0-alpha.12",
-    "@sveti/one-config": "^1.5.5"
+    "@sveti/one-config": "^1.5.5",
+    "markdown-it-deflist": "^4.0.0"
   },
   "devDependencies": {
     "prettier-plugin-jinja-template": "^2.2.0",
