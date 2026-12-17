@@ -35,3 +35,8 @@ Workaround:
 - Transfer issue there
 - Make the "proxy" repo public
 - Now transfer the issue to desired public repo
+
+### Search GitHub issues by their description
+```
+KEYWORD in:body
+```
