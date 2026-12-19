@@ -2,3 +2,7 @@
   eleventyNavigation:
     key: <i class="fa-brands fa-github fa-lg"></i>
     url: https://github.com/open-sveti/digiwiki
+- permalink: false
+  eleventyNavigation:
+    key: <i class="fa-brands fa-linkedin-in fa-lg"></i>
+    url: https://www.linkedin.com/showcase/digiwiki/
