@@ -6,3 +6,7 @@
   eleventyNavigation:
     key: <i class="fa-brands fa-linkedin-in fa-lg"></i>
     url: https://www.linkedin.com/showcase/digiwiki/
+- permalink: false
+  eleventyNavigation:
+    key: <i><img src="https://11tybundle.dev/img/logo.svg"></i>
+    url: https://11tybundle.dev/authors/digiwiki/
