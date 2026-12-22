@@ -8,5 +8,9 @@
     url: https://www.linkedin.com/showcase/digiwiki/
 - permalink: false
   eleventyNavigation:
+    key: <i class="fa-brands fa-mastodon fa-lg"></i>
+    url: https://mastodon.social/@sveti/tagged/digiwiki
+- permalink: false
+  eleventyNavigation:
     key: <i><img src="https://11tybundle.dev/img/logo.svg"></i>
     url: https://11tybundle.dev/authors/digiwiki/
