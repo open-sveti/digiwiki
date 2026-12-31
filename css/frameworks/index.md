@@ -6,20 +6,20 @@ title: Top CSS frameworks <mark>2026–2040</mark>
 
 Now percentages calculated against all total survey participants (~9,000–10,000 developers across the entire State of CSS, many of whom write vanilla CSS, CSS-in-JS, or no frameworks at all).
 
-| Framework       | 2011           | 2013           | 2014           | 2015           | 2016           | 2017           | 2020           | 2022           | 2025           | 🚥  | _2026_           | _2030_           | _2040_           |
-| --------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | --- | ---------------- | ---------------- | ---------------- |
-| Tailwind        | —              | —              | —              | —              | —              | 🚀             | 17%            | 33%            | <big>54</big>% | 🟢  | <big>_56%_</big> | <big>_62%_</big> | <big>_65%_</big> |
-| Bootstrap       | 🚀             | <big>20</big>% | <big>30</big>% | <big>36</big>% | <big>42</big>% | <big>52</big>% | <big>65</big>% | <big>54</big>% | 37%            | 🟡  | _34%_            | _22%_            | _12%_            |
-| Pico / Blades   | —              | —              | —              | —              | —              | —              | 🚀             | 2%             | 9%             | 🟢  | _11%_            | _15%_            | _18%_            |
-| Ant Design      | —              | —              | —              | 🚀             | 2%             | 5%             | 8%             | 12%            | 9%             | 🟡  | _9%_             | _8%_             | _6%_             |
-| UnoCSS          | —              | —              | —              | —              | —              | —              | —              | 🚀             | 5%             | 🟢  | _6%_             | _8%_             | _10%_            |
-| Open Props      | —              | —              | —              | —              | —              | —              | —              | 🚀             | 5%             | 🟢  | _5%_             | _7%_             | _8%_             |
-| Bulma           | —              | —              | —              | —              | 🚀             | 9%             | 22%            | 18%            | 6%             | 🔴  | _5%_             | _2%_             | —                |
-| Materialize     | —              | —              | 🚀             | 6%             | 11%            | 16%            | 17%            | 12%            | 6%             | 🔴  | _4%_             | _2%_             | —                |
-| Foundation      | 🚀             | 9%             | 14%            | 16%            | 18%            | 21%            | 20%            | 12%            | 5%             | 🔴  | _3%_             | _1%_             | —                |
-| Semantic UI     | —              | 🚀             | 8%             | 12%            | 15%            | 18%            | 14%            | 10%            | 4%             | 🔴  | _3%_             | _1%_             | —                |
-| 960 Grid System | <big>35</big>% | 11%            | —              | —              | —              | —              | —              | —              | —              | ❌  | —                | —                | —                |
-| Blueprint CSS   | 16%            | 4%             | —              | —              | —              | —              | —              | —              | —              | ❌  | —                | —                | —                |
+| Framework         | 2011           | 2013           | 2014           | 2015           | 2016           | 2017           | 2020           | 2022           | 2025           | 🚥  | _2026_           | _2030_           | _2040_           |
+| ----------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | --- | ---------------- | ---------------- | ---------------- |
+| Tailwind          | —              | —              | —              | —              | —              | 🚀             | 17%            | 33%            | <big>54</big>% | 🟢  | <big>_56%_</big> | <big>_62%_</big> | <big>_65%_</big> |
+| Bootstrap         | 🚀             | <big>20</big>% | <big>30</big>% | <big>36</big>% | <big>42</big>% | <big>52</big>% | <big>65</big>% | <big>54</big>% | 37%            | 🟡  | _34%_            | _22%_            | _12%_            |
+| Pico → Blades CSS | —              | —              | —              | —              | —              | —              | 🚀             | 2%             | 9%             | 🟢  | _11%_            | _15%_            | _18%_            |
+| Ant Design        | —              | —              | —              | 🚀             | 2%             | 5%             | 8%             | 12%            | 9%             | 🟡  | _9%_             | _8%_             | _6%_             |
+| UnoCSS            | —              | —              | —              | —              | —              | —              | —              | 🚀             | 5%             | 🟢  | _6%_             | _8%_             | _10%_            |
+| Open Props        | —              | —              | —              | —              | —              | —              | —              | 🚀             | 5%             | 🟢  | _5%_             | _7%_             | _8%_             |
+| Bulma             | —              | —              | —              | —              | 🚀             | 9%             | 22%            | 18%            | 6%             | 🔴  | _5%_             | _2%_             | —                |
+| Materialize       | —              | —              | 🚀             | 6%             | 11%            | 16%            | 17%            | 12%            | 6%             | 🔴  | _4%_             | _2%_             | —                |
+| Foundation        | 🚀             | 9%             | 14%            | 16%            | 18%            | 21%            | 20%            | 12%            | 5%             | 🔴  | _3%_             | _1%_             | —                |
+| Semantic UI       | —              | 🚀             | 8%             | 12%            | 15%            | 18%            | 14%            | 10%            | 4%             | 🔴  | _3%_             | _1%_             | —                |
+| 960 Grid System   | <big>35</big>% | 11%            | —              | —              | —              | —              | —              | —              | —              | ❌   | —                | —                | —                |
+| Blueprint CSS     | 16%            | 4%             | —              | —              | —              | —              | —              | —              | —              | ❌   | —                | —                | —                |
 
 {.striped}
 
@@ -59,6 +59,6 @@ Now percentages calculated against all total survey participants (~9,000–10,00
   - Ant Design: [Ant Design Team (2015)](https://github.com/ant-design/ant-design)
   - Bulma: [Jeremy Thomas (2016)](https://github.com/jgthms/bulma)
   - Tailwind CSS: [Adam Wathan (2017)](https://github.com/tailwindlabs/tailwindcss)
-  - Pico / Blades: [Lucas Larroche (2020)](https://github.com/picocss/pico) / [Anton Staroverov (2026)](https://github.com/open-sveti/blades)
+  - Pico / Blades CSS: [Lucas Larroche (2020)](https://github.com/picocss/pico) / [Anton Staroverov (2026)](https://github.com/open-sveti/blades)
   - UnoCSS: [Anthony Fu (2021)](https://github.com/unocss/unocss)
   - Open Props: [Adam Argyle (2021)](https://github.com/argyleink/open-props)
