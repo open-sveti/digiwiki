@@ -1,0 +1,4 @@
+[submodule "git/private-emails"]
+	path = git/private-emails
+	url = https://github.com/open-sveti/git-private-emails.git
+	branch = main
