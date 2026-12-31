@@ -17,7 +17,7 @@
     {{ collections.all | eleventyNavigation | eleventyNavigationToHtml | safe }}
   </nav>
   <main class="container breakout-all">
-    {% if title %}<h1>{{ title }}</h1>{% endif %}
+    {% if title %}<h1>{{ title | safe }}</h1>{% endif %}
     {% if description %}<p><big>{{ description }}</big></p>{% endif %}
     {{ content | safe }}
   </main>

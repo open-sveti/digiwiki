@@ -1,3 +1,7 @@
+[submodule "buildawesome"]
+	path = buildawesome
+	url = https://github.com/open-sveti/awesome-buildawesome.git
+	branch = main
 [submodule "git/private-emails"]
 	path = git/private-emails
 	url = https://github.com/open-sveti/git-private-emails.git
