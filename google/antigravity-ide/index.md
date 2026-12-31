@@ -9,7 +9,11 @@ For simplicity, let's call Antigravity as `A9y`, similar to `K8s` for Kubernetes
 
 ---
 
-## antigravity-ide://settings/window.autoDetectColorScheme ON
+### antigravity-ide://settings/scm.defaultViewMode = tree
+
+### antigravity-ide://settings/window.autoDetectColorScheme ON
+
+---
 
 ## AI <small>Tricks</small>
 
