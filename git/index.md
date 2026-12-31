@@ -27,6 +27,13 @@ rm -rf .git/modules/path/to/submodule
 S="path/to/submodule" && git submodule deinit -f "$S" && git rm -f "$S" && rm -rf ".git/modules/$S"
 ```
 
+### Replace Tracked Git Folder with Submodule
+
+```sh
+git rm -r --cached path/to/folder
+git add .gitmodules path/to/folder
+```
+
 ### Search the whole git history
 
 ```sh
@@ -128,6 +135,7 @@ git clone https://github.com/user/repo.git --separate-git-dir ~/Developer/repo.g
 ```
 
 ### Create and switch to a new branch
+
 ```sh
 git switch -c BRANCH_NAME
 ```
