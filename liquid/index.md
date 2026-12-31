@@ -2,25 +2,20 @@
 title: Liquid (templating language)
 ---
 
-##### Create array
+Official docs:
 
-```liquid {data-caption=.liquid}
+- https://shopify.github.io/liquid/basics/introduction/
+- https://shopify.github.io/liquid/#filters-section
 
-{% capture _new_array %}
+## Syntax highlighting & auto-formatting {#liquid-vscode}
 
-1
+1. Simply install `Shopify.theme-check-vscode` = https://shopify.dev/docs/storefronts/themes/tools/shopify-liquid-vscode
 
-2
+That's it! Thanks to Shopify, you do not need to install Prettier separately to format your Liquid code.
 
-3
+The `Shopify.theme-check-vscode` extension comes bundled with its own instance of the Prettier Liquid plugin, so it works completely out of the box.
 
-{% endcapture %}
-
-{% assign _new_array = _new_array | strip | split: '\n' %}
-
-```
-
-##### Beware: False Positives <small>in `.liquid`</small>
+### Beware: False Positives <small>in `.liquid`</small>
 
 - https://liquidjs.com/tutorials/truthy-and-falsy.html
 
@@ -47,5 +42,27 @@ title: Liquid (templating language)
 ```liquid
 
 {% if my_array.size > 0 %} This ensures the list isn't empty. {% endif %}
+
+```
+
+---
+
+## Tricks
+
+### Create array
+
+```liquid {data-caption=.liquid}
+
+{% capture _new_array %}
+
+1
+
+2
+
+3
+
+{% endcapture %}
+
+{% assign _new_array = _new_array | strip | split: '\n' %}
 
 ```
