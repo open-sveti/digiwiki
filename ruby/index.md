@@ -65,7 +65,7 @@ Living example: https://github.com/anyblades/bladeswitch/blob/main/_config.yml
 
 ---
 
-## Jekyll tricks
+## Jekyll
 
 ### Running GitHub Pages' Jekyll locally
 
