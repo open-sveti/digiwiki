@@ -18,7 +18,7 @@
   </nav>
   <main class="container breakout-all">
     {% if title %}<h1>{{ title | safe }}</h1>{% endif %}
-    {% if description %}<p><big>{{ description }}</big></p>{% endif %}
+    {% if description %}<big>{{ description | markdownify | safe }}</big>{% endif %}
     {{ content | safe }}
   </main>
   <hr>
